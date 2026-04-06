@@ -1,0 +1,10 @@
+
+supabase/.temp/
+supabase-cli
+cli-latest
+.vscode/
+
+# dotenvx
+.env
+.env.local
+.env.*.local
